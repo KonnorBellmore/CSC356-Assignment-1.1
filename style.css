@@ -1,0 +1,74 @@
+/* Basic colors and spacing used throughout both pages */
+body {
+    background-color: #101522;
+    color: #f4eee9;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    line-height: 1.6;
+}
+
+/* Headings match the Mars theme */
+h1, h2 {
+    color: coral;
+}
+
+/* Keep the main content from stretching too wide */
+main {
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+/* Style only the list inside the navigation menu */
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    padding: 0;
+}
+
+/* Style only the links inside the navigation menu */
+nav a {
+    background-color: coral;
+    color: #101522;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Make menu links change color when the mouse hovers over them */
+nav a:hover {
+    background-color: navy;
+    color: coral;
+}
+
+/* Give each form question its own row */
+.formRow {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    padding: 8px;
+    width: 90%;
+    max-width: 500px;
+}
+
+button {
+    background-color: coral;
+    color: #101522;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* JavaScript displays validation messages here */
+#message {
+    color: #ffaaa0;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
