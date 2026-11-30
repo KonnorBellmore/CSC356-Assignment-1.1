@@ -72,3 +72,19 @@ button {
     font-weight: bold;
     margin-bottom: 15px;
 }
+
+/* Style the Mars departure countdown */
+.countdown {
+    background-color: #242424;
+    color: #ff7849;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Style the countdown numbers */
+.countdown h2 {
+    font-size: 32px;
+    margin: 0;
+}

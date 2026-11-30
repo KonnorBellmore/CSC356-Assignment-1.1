@@ -15,6 +15,7 @@
             <ul>
                 <li><a href="home.php">Home</a></li>
                 <li><a href="application.php">Pilot Application</a></li>
+                <li><a href="countdown.php">Countdown</a></li>
             </ul>
         </nav>
     </header>
