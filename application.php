@@ -13,14 +13,17 @@
     <header>
         <h1>Red Horizon Tours</h1>
         <!-- Navigation stays consistent across the site -->
-        <nav>
+
+<nav>
     <ul>
         <li><a href="home.php">Home</a></li>
         <li><a href="application.php">Pilot Application</a></li>
         <li><a href="countdown.php">Countdown</a></li>
+        <li><a href="tours.php">Mars Tours</a></li>
         <li><a href="login.php">Employee Login</a></li>
     </ul>
 </nav>
+
     </header>
 
     <main>

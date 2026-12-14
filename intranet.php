@@ -25,15 +25,17 @@ $username = $_SESSION["username"];
 
     <header>
         <h1>Red Horizon Tours</h1>
-        <nav>
-            <ul>
-                <li><a href="home.php">Home</a></li>
-                <li><a href="application.php">Pilot Application</a></li>
-                <li><a href="countdown.php">Countdown</a></li>
-                <li><a href="intranet.php">Employee Intranet</a></li>
-                <li><a href="logout.php">Log Out</a></li>
-            </ul>
-        </nav>
+<nav>
+    <ul>
+        <li><a href="home.php">Home</a></li>
+        <li><a href="application.php">Pilot Application</a></li>
+        <li><a href="countdown.php">Countdown</a></li>
+        <li><a href="tours.php">Mars Tours</a></li>
+        <li><a href="intranet.php">Employee Intranet</a></li>
+        <li><a href="logout.php">Log Out</a></li>
+    </ul>
+</nav>
+
     </header>
 
     <main>

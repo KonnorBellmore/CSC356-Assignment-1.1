@@ -55,14 +55,16 @@ if (isset($_POST["username"]) && isset($_POST["password"])) {
 
     <header>
         <h1>Red Horizon Tours</h1>
-        <nav>
-            <ul>
-                <li><a href="home.php">Home</a></li>
-                <li><a href="application.php">Pilot Application</a></li>
-                <li><a href="countdown.php">Countdown</a></li>
-                <li><a href="login.php">Employee Login</a></li>
-            </ul>
-        </nav>
+<nav>
+    <ul>
+        <li><a href="home.php">Home</a></li>
+        <li><a href="application.php">Pilot Application</a></li>
+        <li><a href="countdown.php">Countdown</a></li>
+        <li><a href="tours.php">Mars Tours</a></li>
+        <li><a href="login.php">Employee Login</a></li>
+    </ul>
+</nav>
+
     </header>
 
     <main>

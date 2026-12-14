@@ -88,3 +88,42 @@ button {
     font-size: 32px;
     margin: 0;
 }
+
+/* Tour page styling*/
+
+/* Style the individual tour sections. */
+.tour {
+    background-color: #242424;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+/* Style the tour headings. */
+.tour h2 {
+    color: #ff7849;
+}
+
+/* Style the interactive tour buttons. */
+.tour-button {
+    background-color: #ff7849;
+    color: #ffffff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Change the button color when hovered over. */
+.tour-button:hover {
+    background-color: #c94e28;
+}
+
+/* Style the expandable tour information. */
+.tour-details {
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 3px solid #ff7849;
+    background-color: #303030;
+}
