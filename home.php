@@ -11,13 +11,14 @@
     <header>
         <h1>Red Horizon Tours</h1>
         <!-- Keep the same menu on both pages -->
-        <nav>
-            <ul>
-                <li><a href="home.php">Home</a></li>
-                <li><a href="application.php">Pilot Application</a></li>
-                <li><a href="countdown.php">Countdown</a></li>
-            </ul>
-        </nav>
+      <nav>
+    <ul>
+        <li><a href="home.php">Home</a></li>
+        <li><a href="application.php">Pilot Application</a></li>
+        <li><a href="countdown.php">Countdown</a></li>
+        <li><a href="login.php">Employee Login</a></li>
+    </ul>
+</nav>
     </header>
 
     <main>
